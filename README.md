@@ -1,0 +1,1 @@
+# Captura-de-Dados-Simples-em-Python-
